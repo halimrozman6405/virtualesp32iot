@@ -121,3 +121,10 @@
 body,.card,.dashbox,.metric,.nav,.dropdown{transition:background-color .25s,border-color .25s,color .25s}
 /* Light theme: soft off-white and slate tones */
 :root[data-theme="light"]{color-scheme:light;--bg:#f1f4f7;--panel:#fbfcfd;--panel2:#e9eef3;--line:#d5dde6;--text:#233245;--muted:#5a6b7e;--cyan:#0e7584;--green:#26775a;--amber:#8f5f14;--accent2:#2f6fae;--hair:#1b2a3c14;--nav-bg:#f1f4f7ea;--glow:#dbe9f2;--on-accent:#ffffff;--shadow:#1b2a3c26;--log-text:#46586b;--switch-off:#a9b6c4;--switch-on:#2e8a78;--line2:#bccad8;--chip-line:#8cc3b6;--tag-line:#9ccbd6;--grad-a:#e4eef6;--grad-b:#f3f7fa;--node-bg:#ffffff}
+
+/* Tools page */
+.cards.two{grid-template-columns:1fr 1fr}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.videoframe{aspect-ratio:16/9;width:100%;max-width:860px;margin:16px auto 0}
+.videoframe iframe{width:100%;height:100%;border:0;border-radius:12px}
+@media(max-width:760px){.cards.two{grid-template-columns:1fr}}
