@@ -1,10 +1,44 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Virtual ESP32 MQTT Telemetry and Remote Control Using Wokwi and HiveMQ.">
-<title>About | ESP32 MQTT Lab</title><link rel="stylesheet" href="css/style.css"></head><body>
+<meta name="description" content="About the Virtual ESP32 MQTT Telemetry and Remote Control project by Halim Bin Rozman, UiTM.">
+<title>About | ESP32 MQTT Lab</title><link rel="stylesheet" href="css/style.css">
+<style>
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.info div{background:var(--panel2);border-radius:12px;padding:14px 16px}
+.info small{display:block;color:var(--muted);font-size:11px;letter-spacing:1px;text-transform:uppercase;margin-bottom:2px}
+.info b{font-size:15px}.info .wide{grid-column:1/-1}
+.info a{color:var(--cyan)}
+@media(max-width:760px){.info{grid-template-columns:1fr}}
+</style></head><body>
 <header class="nav"><div class="wrap navin"><a target="_self" class="brand" href="index.html"><span class="logo">E</span> ESP32 MQTT LAB</a>
 <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 <nav class="dropdown" id="menu" aria-label="Main menu"><a target="_self" href="index.html">Home</a><a target="_self" href="overview.html">Overview</a><a target="_self" href="architecture.html">Architecture</a><a target="_self" href="dashboard.html">Dashboard</a><a target="_self" href="demonstration.html">Demonstration</a><a target="_self" href="gallery.html">Gallery</a><a target="_self" href="about.html" class="active" aria-current="page">About</a></nav></div></header>
-<main><section class="section pagehead"><div class="wrap"><div class="eyebrow">About</div><h2>Project information</h2><p class="lead">Virtual ESP32 MQTT Telemetry and Remote Control Using Wokwi and HiveMQ</p><div class="card" style="margin-top:22px"><b>Embedded Systems · UiTM</b><p style="margin-top:6px">A learning project exploring MQTT-based telemetry and remote control in a virtual IoT environment.</p><small style="color:var(--muted)">Add group member names, course code, lecturer and semester details here.</small></div></div></section></main>
+<main>
+<section class="section pagehead"><div class="wrap">
+<div class="eyebrow">About</div>
+<h2>Project information</h2>
+<p class="lead">Virtual ESP32 MQTT Telemetry and Remote Control Using Wokwi and HiveMQ</p>
+
+<div class="card" style="margin-top:22px">
+<h3 style="margin-top:0">About this project</h3>
+<p>This individual assignment demonstrates two-way IoT communication using MQTT. A virtual ESP32 built in Wokwi publishes simulated telemetry to a HiveMQ broker and listens for commands sent from a browser-based MQTT client. Through this project I learned how the publish/subscribe model works, how topics connect devices through a broker, and how an embedded device can be monitored and controlled remotely without any physical hardware.</p>
+<p style="margin-top:12px"><span class="tag">Wokwi</span><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">HiveMQ</span></p>
+</div>
+
+<div class="card" style="margin-top:16px">
+<h3 style="margin-top:0">Student details</h3>
+<div class="info">
+<div><small>Name</small><b>Halim Bin Rozman</b></div>
+<div><small>Matric number</small><b>2024878972</b></div>
+<div class="wide"><small>Programme</small><b>CEEE270 · Bachelor of Engineering Technology (Digitalization and Automation) with Honours</b></div>
+<div class="wide"><small>Course</small><b>ECE551 · Multimedia Systems and Applications</b></div>
+<div><small>Lecturer</small><b>Sir Muhammad Rajaei Bin Dzulkifli</b></div>
+<div><small>Semester</small><b>Semester 5</b></div>
+<div class="wide"><small>Institution</small><b>Universiti Teknologi MARA (UiTM)</b></div>
+<div class="wide"><small>Contact</small><b><a href="mailto:halimrozman6405@gmail.com">halimrozman6405@gmail.com</a></b></div>
+</div>
+</div>
+</div></section>
+</main>
 <footer class="wrap footer"><span>© 2026 ESP32 MQTT Lab · Academic project showcase</span><span>Virtual prototype · Wokwi + HiveMQ + MQTT</span></footer>
 <script src="js/main.js"></script></body></html>
