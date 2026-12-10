@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Halim Bin Rozman about the Virtual ESP32 MQTT project.">
+<title>Contact | ESP32 MQTT Lab</title><link rel="icon" href="assets/images/logo.png"><link rel="stylesheet" href="css/style.css">
+</head><body>
+<header class="nav"><div class="wrap navin"><a target="_self" class="brand" href="index.html"><img class="logo-img" src="assets/images/logo.png" alt="ESP32 MQTT Lab logo" width="110" height="110" style="width:var(--logo,110px);height:var(--logo,110px);object-fit:contain;border-radius:10px;transition:.2s"> ESP32 MQTT LAB</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+<nav class="dropdown" id="menu" aria-label="Main menu"><a target="_self" href="index.html">Home</a><a target="_self" href="overview.html">Overview</a><a target="_self" href="architecture.html">Architecture</a><a target="_self" href="dashboard.html">Dashboard</a><a target="_self" href="demonstration.html">Demonstration</a><a target="_self" href="gallery.html">Gallery</a><a target="_self" href="about.html">About</a><a target="_self" href="contact.html" class="active" aria-current="page">Contact</a></nav></div></header>
+<main><section class="section pagehead"><div class="wrap"><div class="eyebrow">Contact</div><h2>Get in touch</h2>
+<p class="lead">Have a question about this project? Fill in the form and your email app will open with the message ready to send to me.</p>
+<div class="contact-grid"><form class="card cform" id="contactForm" novalidate>
+<label for="cname">Name</label><input id="cname" type="text" required autocomplete="name">
+<label for="cemail">Email</label><input id="cemail" type="email" required autocomplete="email">
+<label for="csubject">Subject</label><input id="csubject" type="text" required>
+<label for="cmsg">Message</label><textarea id="cmsg" rows="6" required></textarea>
+<button class="btn primary" type="submit">Send message</button><p class="form-status" id="formStatus" role="status"></p></form>
+<div class="card"><h3 style="margin-top:0">Contact details</h3><p><b>Halim Bin Rozman</b><br>Universiti Teknologi MARA (UiTM)<br>Faculty of Electrical Engineering, Johor Branch, Pasir Gudang Campus</p><p style="margin-top:12px"><a href="mailto:halimrozman6405@gmail.com" style="color:var(--cyan)">halimrozman6405@gmail.com</a></p></div></div></div></section></main>
+<footer class="wrap footer"><span>© 2026 ESP32 MQTT Lab · Academic project showcase</span><span>Virtual prototype · Wokwi + HiveMQ + MQTT</span></footer>
+<script src="js/main.js"></script><script src="js/contact.js"></script></body></html>
