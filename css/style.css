@@ -167,3 +167,7 @@ a.card:active{border-color:var(--cyan);background:var(--panel2);transform:scale(
 .ico{width:48px;height:48px;border-radius:12px;background:var(--panel2);color:var(--cyan);display:grid;place-items:center;margin-bottom:6px}
 .ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 a.card:active .ico{background:var(--bg)}
+
+/* Connection map icons */
+.node .symbol{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 4px;border-radius:14px;background:var(--panel2);font-size:0}
+.node .symbol svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
