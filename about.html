@@ -13,20 +13,19 @@
 <header class="nav"><div class="wrap navin"><a target="_self" class="brand" href="index.html"><img class="logo-img" src="assets/images/logo.png" alt="ESP32 MQTT Lab logo" width="110" height="110" style="width:var(--logo,110px);height:var(--logo,110px);object-fit:contain;border-radius:10px;transition:.2s"> ESP32 MQTT LAB</a>
 <div class="navbtns"><button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light mode" title="Switch theme"><span aria-hidden="true">☀</span></button><button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button></div>
 <nav class="dropdown" id="menu" aria-label="Main menu"><a target="_self" href="index.html">Home</a><a target="_self" href="overview.html">Overview</a><a target="_self" href="architecture.html">Architecture</a><a target="_self" href="dashboard.html">Dashboard</a><a target="_self" href="tools.html">Tools</a><a target="_self" href="gallery.html">Gallery</a><a target="_self" href="about.html" class="active" aria-current="page">About</a><a target="_self" href="contact.html">Contact Us</a></nav></div></header>
-<main>
-<section class="section pagehead"><div class="wrap">
-<div class="eyebrow">About</div>
-<h2>Project information</h2>
+<main><section class="section pagehead"><div class="wrap">
+<div class="eyebrow">About</div><h2>About this website</h2>
 <p class="lead">Virtual ESP32 MQTT Telemetry and Remote Control Using Wokwi and HiveMQ</p>
 
-<div class="card" style="margin-top:22px">
-<h3 style="margin-top:0">About this project</h3>
-<p>This individual assignment demonstrates two-way IoT communication using MQTT. A virtual ESP32 built in Wokwi publishes simulated telemetry to a HiveMQ broker and listens for commands sent from a browser-based MQTT client. Through this project I learned how the publish/subscribe model works, how topics connect devices through a broker, and how an embedded device can be monitored and controlled remotely without any physical hardware.</p>
-<p style="margin-top:12px"><span class="tag">Wokwi</span><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">HiveMQ</span></p>
-</div>
+<div class="card" style="margin-top:22px"><h3 style="margin-top:0">What this website is about</h3>
+<p>This website presents my Project 1 work: a virtual ESP32 that sends simulated sensor readings (telemetry) over MQTT and can be controlled remotely. The ESP32 runs in the Wokwi simulator and talks to a HiveMQ broker, and a browser-based MQTT client is used to monitor it and send commands.</p>
+<p style="margin-top:10px">Use the menu to see the project overview, the system architecture, an interactive dashboard demo, the tools used, and my poster, animation and video.</p>
+<p style="margin-top:12px"><span class="tag">Wokwi</span><span class="tag">ESP32</span><span class="tag">MQTT</span><span class="tag">HiveMQ</span></p></div>
 
-<div class="card" style="margin-top:16px">
-<h3 style="margin-top:0">Student details</h3>
+<div class="card" style="margin-top:16px"><h3 style="margin-top:0">Why I built it</h3>
+<p>This website is my ECE551 Project 2. The task is to share my research work online as a researcher at UiTM, using HTML5 and multimedia elements such as text, images, a poster, an animation and a video. Building it let me present my Project 1 work in one place and practise creating and publishing a website.</p></div>
+
+<div class="card" style="margin-top:16px"><h3 style="margin-top:0">Student details</h3>
 <div class="info">
 <div><small>Name</small><b>Halim Bin Rozman</b></div>
 <div><small>Matric number</small><b>2024878972</b></div>
@@ -35,9 +34,16 @@
 <div><small>Lecturer</small><b>Sir Muhammad Rajaei Bin Dzulkifli</b></div>
 <div><small>Semester</small><b>Semester 5</b></div>
 <div class="wide"><small>Institution</small><b>Universiti Teknologi MARA (UiTM)</b></div>
+</div></div>
+
+<h2 style="margin-top:48px">Use of Generative AI</h2>
+<p class="lead">Generative AI helped me build this website. Here is what I used it for, the prompts I gave, and how I checked the results.</p>
+<div class="cards two">
+<div class="card"><h3 style="margin-top:0">Tool used</h3><p><b>Claude</b> (Anthropic), a chat-based AI assistant. I gave it my original page, my files and my instructions, and it wrote the HTML, CSS and JavaScript for the site. I asked for changes step by step until I was happy with each page.</p></div>
+<div class="card"><h3 style="margin-top:0">Scope of AI use</h3><p>AI was used only to build the website code. The Project 1 content shown here (the Wokwi and HiveMQ simulation, poster, animation and video) comes from my earlier coursework.</p></div>
 </div>
-</div>
-</div></section>
-</main>
+<div class="tablewrap"><table class="ptable"><thead><tr><th>My prompt (summary)</th><th>What the AI produced</th></tr></thead><tbody><tr><td>I gave my single-page HTML and asked for the menu to be a 3-line button with a dropdown, with each menu item on its own page.</td><td>A hamburger dropdown menu and separate pages, organised into css, js and assets folders.</td></tr><tr><td>I asked to add my poster, animation and YouTube video, stacked and centred (poster, animation, video).</td><td>The Gallery page with the poster, animated GIF and embedded YouTube player.</td></tr><tr><td>I asked to add my logo, resize it and make the top bar more compact.</td><td>Logo and top bar styling in CSS.</td></tr><tr><td>I uploaded the Project 2 guideline and asked the AI to follow it.</td><td>The Contact Us page and a 2×3 table of links, matching the guideline.</td></tr><tr><td>I asked for the dashboard graphs to follow the generated sample values, with separate temperature and humidity graphs.</td><td>Two live charts that update every time a new sample is generated.</td></tr><tr><td>I asked for a light and dark mode button with colours that are soft for the eyes.</td><td>A theme button with two soft colour palettes, remembered in the browser.</td></tr><tr><td>I asked to turn the Demonstration page into a page that introduces Wokwi and HiveMQ, with a beginner video.</td><td>The Tools page with links, short introductions and an embedded tutorial.</td></tr><tr><td>I asked for buttons and links to be more noticeable on mobile, where there is no hover.</td><td>Clearer button, link and card styles that react when tapped.</td></tr></tbody></table></div>
+<div class="card" style="margin-top:16px"><h3 style="margin-top:0">How I checked the output</h3><p>I opened every page in my browser, tested the menu, links, video, dashboard and buttons, and corrected the text so it matches my Project 1 work. AI can make mistakes, so I reviewed what it produced before using it.</p></div>
+</div></section></main>
 <footer class="wrap footer"><span>© 2026 ESP32 MQTT Lab · Academic project showcase</span><span>Virtual prototype · Wokwi + HiveMQ + MQTT</span></footer>
 <script src="js/main.js"></script></body></html>
