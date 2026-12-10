@@ -156,3 +156,9 @@ a.card:active{border-color:var(--cyan);background:var(--panel2);transform:scale(
 .switch:active{transform:scale(.94)}
 .gallery-item>a img{border:1px solid var(--line2)}
 .gallery-item>a:active img{opacity:.85}
+
+/* Centred page layout (Contact Us) */
+.pagehead.center{text-align:center}
+.pagehead.center .lead{margin-left:auto;margin-right:auto}
+.pagehead.center .contact-grid.one{justify-content:center}
+.pagehead.center .btnrow{justify-content:center}
