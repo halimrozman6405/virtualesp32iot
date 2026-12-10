@@ -162,3 +162,8 @@ a.card:active{border-color:var(--cyan);background:var(--panel2);transform:scale(
 .pagehead.center .lead{margin-left:auto;margin-right:auto}
 .pagehead.center .contact-grid.one{justify-content:center}
 .pagehead.center .btnrow{justify-content:center}
+
+/* Card icons: line icons in a soft tile */
+.ico{width:48px;height:48px;border-radius:12px;background:var(--panel2);color:var(--cyan);display:grid;place-items:center;margin-bottom:6px}
+.ico svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+a.card:active .ico{background:var(--bg)}
