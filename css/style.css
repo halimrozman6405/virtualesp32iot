@@ -201,3 +201,7 @@ a.cc-row{color:var(--cyan);font-weight:500;min-height:36px;margin:0}
 .profile-info{flex:1;min-width:0}
 .profile .info{margin-top:0}
 @media(max-width:640px){.profile{flex-direction:column;align-items:center}.avatar{width:160px;height:160px}.profile-info{width:100%}}
+/* Photo fills the full height beside the student details */
+.profile{align-items:stretch}
+.avatar{width:240px;height:auto;min-height:180px;align-self:stretch;object-position:center 25%}
+@media(max-width:640px){.avatar{width:100%;max-width:260px;height:260px;align-self:center}}
