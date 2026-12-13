@@ -194,3 +194,10 @@ a.cc-row{color:var(--cyan);font-weight:500;min-height:36px;margin:0}
 @media(max-width:640px){.contactcard{padding:24px 18px}.cc-top{flex-direction:column;text-align:center;gap:14px}.cc-info{border-left:0;padding-left:0}.cc-info .cc-row{justify-content:center;text-align:left}}
 /* Soft background glow on the Contact Us page, like the reference */
 .pagehead.center{background:radial-gradient(ellipse 60% 50% at 90% 0%,var(--glow) 0,transparent 70%),radial-gradient(ellipse 50% 40% at 5% 100%,var(--glow) 0,transparent 70%)}
+
+/* About page: profile photo beside student details */
+.profile{display:flex;gap:28px;align-items:flex-start;margin-top:18px}
+.avatar{flex:none;width:180px;height:180px;border-radius:20px;object-fit:cover;object-position:center 20%;border:1px solid var(--line2);box-shadow:0 8px 24px var(--shadow)}
+.profile-info{flex:1;min-width:0}
+.profile .info{margin-top:0}
+@media(max-width:640px){.profile{flex-direction:column;align-items:center}.avatar{width:160px;height:160px}.profile-info{width:100%}}
