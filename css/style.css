@@ -171,3 +171,26 @@ a.card:active .ico{background:var(--bg)}
 /* Connection map icons */
 .node .symbol{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 4px;border-radius:14px;background:var(--panel2);font-size:0}
 .node .symbol svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== Contact Us card ===== */
+.eyebrow.lines{display:flex;align-items:center;justify-content:center;gap:14px}
+.eyebrow.lines::before,.eyebrow.lines::after{content:"";width:52px;height:1px;background:var(--cyan);opacity:.7}
+.contactcard{max-width:830px;margin:32px auto 0;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:30px 34px;box-shadow:0 12px 40px var(--shadow);text-align:left}
+.cc-top{display:flex;align-items:center;gap:30px}
+.cc-badge{flex:none;width:84px;height:84px;border-radius:50%;background:var(--panel2);color:var(--cyan);display:grid;place-items:center}
+.cc-badge svg{width:38px;height:38px}
+.cc-info{border-left:1.5px solid var(--cyan);padding-left:36px}
+.cc-info h3{margin:0 0 8px;font-size:19px}
+.cc-name{font-weight:700;margin:0 0 6px}
+.cc-row{display:flex;align-items:center;gap:10px;margin:6px 0;color:var(--text);font-size:15px}
+.cc-row svg{width:19px;height:19px;flex:none;color:var(--cyan)}
+svg.ln{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.cc-sep{border:0;border-top:1px solid var(--line);margin:22px 0 14px}
+.cc-links{display:flex;flex-direction:column;align-items:center;gap:2px}
+a.cc-row{color:var(--cyan);font-weight:500;min-height:36px;margin:0}
+.cc-btns{margin-top:14px;justify-content:center}
+.btn.pill{border-radius:999px;padding:0 22px;gap:10px}
+.btn.pill svg{width:20px;height:20px;flex:none}
+@media(max-width:640px){.contactcard{padding:24px 18px}.cc-top{flex-direction:column;text-align:center;gap:14px}.cc-info{border-left:0;padding-left:0}.cc-info .cc-row{justify-content:center;text-align:left}}
+/* Soft background glow on the Contact Us page, like the reference */
+.pagehead.center{background:radial-gradient(ellipse 60% 50% at 90% 0%,var(--glow) 0,transparent 70%),radial-gradient(ellipse 50% 40% at 5% 100%,var(--glow) 0,transparent 70%)}
