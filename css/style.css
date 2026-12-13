@@ -205,3 +205,10 @@ a.cc-row{color:var(--cyan);font-weight:500;min-height:36px;margin:0}
 .profile{align-items:stretch}
 .avatar{width:240px;height:auto;min-height:180px;align-self:stretch;object-position:center 25%}
 @media(max-width:640px){.avatar{width:100%;max-width:260px;height:260px;align-self:center}}
+
+/* Photo at normal size; Course, Lecturer, Semester and Institution sit below it */
+.profile{align-items:center}
+.avatar{width:170px;height:170px;min-height:0;align-self:auto;object-position:center 20%}
+.profile-info{display:flex;align-items:center}
+.profile-info .info{width:100%}
+@media(max-width:640px){.profile{flex-direction:column}.avatar{width:100%;max-width:260px;height:260px}.profile-info{width:100%}}
