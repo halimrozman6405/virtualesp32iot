@@ -212,3 +212,6 @@ a.cc-row{color:var(--cyan);font-weight:500;min-height:36px;margin:0}
 .profile-info{display:flex;align-items:center}
 .profile-info .info{width:100%}
 @media(max-width:640px){.profile{flex-direction:column}.avatar{width:100%;max-width:260px;height:260px}.profile-info{width:100%}}
+
+.plain{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.plain li{margin:8px 0}
