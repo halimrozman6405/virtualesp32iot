@@ -1,3 +1,5 @@
-Put these two files here:
-  poster.svg     (your e-poster, formerly Slide1.SVG)
-  animation.gif  (your Project 1b animation)
+Put these files in this folder (names must match):
+  logo.png       website logo
+  poster.svg     Project 1a e-poster
+  animation.gif  Project 1b animation
+  selfpic.jpeg   profile photo (About page)
